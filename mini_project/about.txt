@@ -1,0 +1,23 @@
+Name : G.Pramodh
+Id : 23MCCE26
+
+My mini-project is about UOH Health Insurance Managment Portal
+
+There is Rigestration page , login page , Insurance enrollemnt page , Insurance tracking in this project
+
+Admin - login (Rules)
+
+username : admin_*** or admin (not case senstivite)
+
+staff - login (Rules)
+
+username : staff_*** or staff (not case senstivite)
+
+student - login (Rules)
+
+username : stud_*** or stud (not case senstivite)
+
+
+
+
+
